@@ -1,7 +1,9 @@
 "use strict";
+document.documentElement.classList.add('js');
 (() => {
  const $=s=>document.querySelector(s), money=n=>new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).format(n/100);
  const labels={todos:'Todas as peças',corrente:'Correntes',pulseira:'Pulseiras',brinco:'Brincos',pingente:'Pingentes',feminino:'Feminino'};
+ const subfilters={feminino:[['todos','Todas'],['trevos','Linha Trevos'],['gargantilhas','Gargantilhas'],['zirconias','Pedras & Zircônias'],['perolas','Resina & Pérolas']],pingente:[['todos','Todos'],['letras','Letras Cravejadas']]};
  const key='neves-pedido-v1', byId=new Map(PRODUCTS.map(p=>[p.id,p]));
  let cart={},category='todos',collection='todos',visibleLimit=24,detailProduct=null,trigger=null,timer;
  try{const saved=JSON.parse(localStorage.getItem(key)||'{}');for(const [id,q] of Object.entries(saved||{}))if(byId.has(id)&&Number.isInteger(q)&&q>0)cart[id]=Math.min(q,99);}catch{}
@@ -29,19 +31,22 @@ function setPhoto(img,p){let attempted=false;img.alt=name(p);img.onerror=()=>{if
  $('#count').textContent=list.length+' '+(list.length===1?'peça':'peças');const fragment=document.createDocumentFragment();
  $('#load-more').hidden=list.length<=visibleLimit;for(const p of list.slice(0,visibleLimit)){const card=node('article','product'),button=node('button','photo');button.type='button';button.setAttribute('aria-label','Ver detalhes: '+name(p));button.append(photo(p));button.addEventListener('click',()=>details(p,button));const body=node('div','product-body');body.append(node('p','meta',p.id+(p.length?' · '+p.length+' cm':'')),node('h3','',p.name),node('p','price',money(p.priceCents)));const addButton=node('button','outline','Adicionar ao pedido');addButton.setAttribute('aria-label','Adicionar '+name(p)+' ao pedido');addButton.addEventListener('click',()=>add(p));body.append(addButton);card.append(button,body);fragment.append(card);}
  if(!list.length)fragment.append(node('p','empty','Nenhuma peça encontrada. Experimente outro nome ou filtro.'));$('#products').replaceChildren(fragment);}
- function select(cat,sub='todos'){category=cat;collection=sub;visibleLimit=24;$('#collection-filters').hidden=cat!=='feminino';document.querySelectorAll('#collection-filters button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.collection===sub))); $('#length').value='todos';$('#length').disabled=!['todos','corrente','feminino'].includes(cat);document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.category===cat)));render();}
+ function select(cat,sub='todos'){category=cat;collection=sub;visibleLimit=24;const subs=subfilters[cat],box=$('#collection-filters');box.hidden=!subs;box.setAttribute('aria-label',subs?'Coleções de '+labels[cat].toLowerCase():'');box.replaceChildren(...(subs||[]).map(([slug,title])=>{const f=node('button','',title);f.dataset.collection=slug;f.setAttribute('aria-pressed',String(slug===sub));f.addEventListener('click',()=>select(cat,slug));return f;})); $('#length').value='todos';$('#length').disabled=!['todos','corrente','feminino'].includes(cat);document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.category===cat)));render();}
  for(const [cat,label] of Object.entries(labels)){const b=node('button','',label);b.dataset.category=cat;b.setAttribute('aria-pressed',String(cat==='todos'));b.addEventListener('click',()=>select(cat));$('#tabs').append(b);}
 
- const collections=[['todos','Todas',null],['trevos','Linha Trevos','NP-146'],['gargantilhas','Gargantilhas','NP-162'],['zirconias','Pedras & Zircônias','NP-185'],['perolas','Resina & Pérolas','NP-254'],['letras','Letras Cravejadas','NP-126']];
+ const collections=[['trevos','Linha Trevos','NP-146'],['gargantilhas','Gargantilhas','NP-162'],['zirconias','Pedras & Zircônias','NP-185'],['perolas','Resina & Pérolas','NP-254']];
  for(const [slug,title,id] of collections){
-  const filter=node('button','',title);filter.dataset.collection=slug;filter.setAttribute('aria-pressed',String(slug==='todos'));filter.addEventListener('click',()=>select('feminino',slug));$('#collection-filters').append(filter);
-  if(!id)continue;
   const p=byId.get(id),card=node('a','collection-card');card.href='#catalogo';card.append(photo(p));
   const caption=node('div','collection-caption');caption.append(node('span','',PRODUCTS.filter(x=>x.collection===slug).length+' peças'),node('h3','',title),node('span','collection-arrow','↗'));card.append(caption);card.addEventListener('click',()=>select('feminino',slug));$('#female-collections').append(card);
  }
- for(const id of ['NP-146','NP-151','NP-162','NP-166','NP-185','NP-188','NP-255','NP-126']){
+ for(const id of ['NP-146','NP-151','NP-162','NP-166','NP-185','NP-188','NP-255','NP-190']){
   const p=byId.get(id),card=node('article','product'),b=node('button','photo');b.setAttribute('aria-label','Ver detalhes: '+name(p));b.append(photo(p));b.addEventListener('click',()=>details(p,b));const body=node('div','product-body');body.append(node('p','meta',p.id),node('h3','',name(p)),node('p','price',money(p.priceCents)));const addButton=node('button','outline','Adicionar ao pedido');addButton.addEventListener('click',()=>add(p));body.append(addButton);card.append(b,body);$('#female-featured').append(card);
  }
+
+ const letterItems=PRODUCTS.filter(p=>p.collection==='letras');
+ for(const p of letterItems){const letter=p.name.trim().slice(-1).toUpperCase(),b=node('button','',letter);b.type='button';b.setAttribute('aria-label','Ver pingente letra '+letter);b.addEventListener('click',()=>details(p,b));$('#letter-grid')?.append(b);}
+ document.querySelectorAll('[data-letters]').forEach(a=>a.addEventListener('click',()=>select('pingente','letras')));
+ if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-visible');io.unobserve(e.target);}}),{rootMargin:'0px 0px -8% 0px'});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));}else document.querySelectorAll('.reveal').forEach(el=>el.classList.add('is-visible'));
  document.querySelectorAll('[data-filter]').forEach(a=>a.addEventListener('click',()=>select(a.dataset.filter)));
 
  const picks={corrente:'NP-019',pulseira:'NP-055',brinco:'NP-067',pingente:'NP-074',feminino:'NP-162'};

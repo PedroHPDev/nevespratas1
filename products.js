@@ -10,7 +10,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-002",
-    "name": "Corrente Elo PortuguÃªs 2 mm",
+    "name": "Corrente Elo Português 2 mm",
     "length": 40,
     "priceCents": 13490,
     "category": "corrente",
@@ -50,7 +50,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-007",
-    "name": "Corrente 3 Ã— 1 1,5 mm",
+    "name": "Corrente 3 × 1 1,5 mm",
     "length": 45,
     "priceCents": 10490,
     "category": "corrente",
@@ -58,7 +58,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-008",
-    "name": "Corrente Cartie 2 Ã— 5,5 mm",
+    "name": "Corrente Cartie 2 × 5,5 mm",
     "length": 45,
     "priceCents": 13490,
     "category": "corrente",
@@ -74,7 +74,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-010",
-    "name": "Corrente Italiana Elo PortuguÃªs 1,2 mm",
+    "name": "Corrente Italiana Elo Português 1,2 mm",
     "length": 45,
     "priceCents": 10490,
     "category": "corrente",
@@ -90,7 +90,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-012",
-    "name": "Corrente Italiana CordÃ£o 1,5 mm",
+    "name": "Corrente Italiana Cordão 1,5 mm",
     "length": 45,
     "priceCents": 23990,
     "category": "corrente",
@@ -114,7 +114,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-015",
-    "name": "Corrente Elo PortuguÃªs 2 mm",
+    "name": "Corrente Elo Português 2 mm",
     "length": 45,
     "priceCents": 13490,
     "category": "corrente",
@@ -138,7 +138,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-018",
-    "name": "Corrente Veneziana 1,8 Ã— 3,8 mm",
+    "name": "Corrente Veneziana 1,8 × 3,8 mm",
     "length": 50,
     "priceCents": 20990,
     "category": "corrente",
@@ -154,7 +154,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-020",
-    "name": "Corrente Elo PortuguÃªs F05 2 mm",
+    "name": "Corrente Elo Português F05 2 mm",
     "length": 50,
     "priceCents": 14990,
     "category": "corrente",
@@ -162,7 +162,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-021",
-    "name": "Corrente Elo PortuguÃªs 1,9 mm",
+    "name": "Corrente Elo Português 1,9 mm",
     "length": 50,
     "priceCents": 14990,
     "category": "corrente",
@@ -170,7 +170,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-022",
-    "name": "Corrente Italiana CordÃ£o Fino 1,5 mm",
+    "name": "Corrente Italiana Cordão Fino 1,5 mm",
     "length": 50,
     "priceCents": 28490,
     "category": "corrente",
@@ -186,7 +186,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-024",
-    "name": "Corrente Elo PortuguÃªs F05 2 mm",
+    "name": "Corrente Elo Português F05 2 mm",
     "length": 60,
     "priceCents": 13490,
     "category": "corrente",
@@ -194,7 +194,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-025",
-    "name": "Corrente 3 Ã— 1 2 mm",
+    "name": "Corrente 3 × 1 2 mm",
     "length": 60,
     "priceCents": 22490,
     "category": "corrente",
@@ -210,7 +210,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-027",
-    "name": "Corrente CordÃ£o Baiano 2 mm",
+    "name": "Corrente Cordão Baiano 2 mm",
     "length": 60,
     "priceCents": 32990,
     "category": "corrente",
@@ -234,7 +234,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-030",
-    "name": "Corrente Cartie F05 2 Ã— 4 mm",
+    "name": "Corrente Cartie F05 2 × 4 mm",
     "length": 60,
     "priceCents": 14990,
     "category": "corrente",
@@ -258,7 +258,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-033",
-    "name": "Corrente Veneziana 2 Ã— 5 mm",
+    "name": "Corrente Veneziana 2 × 5 mm",
     "length": 60,
     "priceCents": 29990,
     "category": "corrente",
@@ -266,7 +266,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-034",
-    "name": "Corrente Masculina 3 Ã— 1 1,5 mm",
+    "name": "Corrente Masculina 3 × 1 1,5 mm",
     "length": 60,
     "priceCents": 13490,
     "category": "corrente",
@@ -290,7 +290,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-037",
-    "name": "Corrente Cartie 2 Ã— 3 mm",
+    "name": "Corrente Cartie 2 × 3 mm",
     "length": 70,
     "priceCents": 37490,
     "category": "corrente",
@@ -298,7 +298,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-038",
-    "name": "Corrente Cartie Elo Oval F05 2 Ã— 4 mm",
+    "name": "Corrente Cartie Elo Oval F05 2 × 4 mm",
     "length": 70,
     "priceCents": 16490,
     "category": "corrente",
@@ -306,7 +306,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-039",
-    "name": "Corrente Masculina Cartie 4 Ã— 7 mm",
+    "name": "Corrente Masculina Cartie 4 × 7 mm",
     "length": 70,
     "priceCents": 80990,
     "category": "corrente",
@@ -330,7 +330,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-042",
-    "name": "Corrente 3 Ã— 1 3 mm",
+    "name": "Corrente 3 × 1 3 mm",
     "length": 70,
     "priceCents": 29990,
     "category": "corrente",
@@ -370,7 +370,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-047",
-    "name": "Corrente Masculina 3 Ã— 1 2 mm",
+    "name": "Corrente Masculina 3 × 1 2 mm",
     "length": 70,
     "priceCents": 25490,
     "category": "corrente",
@@ -394,7 +394,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-050",
-    "name": "Corrente Masculina Veneziana 2 Ã— 5 mm",
+    "name": "Corrente Masculina Veneziana 2 × 5 mm",
     "length": 70,
     "priceCents": 32990,
     "category": "corrente",
@@ -410,7 +410,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-052",
-    "name": "Corrente Masculina Cartier 3,5 Ã— 7 mm",
+    "name": "Corrente Masculina Cartier 3,5 × 7 mm",
     "length": 70,
     "priceCents": 77990,
     "category": "corrente",
@@ -418,7 +418,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-053",
-    "name": "Corrente Masculina 3 Ã— 1 5 mm",
+    "name": "Corrente Masculina 3 × 1 5 mm",
     "length": 70,
     "priceCents": 79490,
     "category": "corrente",
@@ -426,7 +426,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-054",
-    "name": "Corrente Masculina 3 Ã— 1 4 mm",
+    "name": "Corrente Masculina 3 × 1 4 mm",
     "length": 70,
     "priceCents": 55490,
     "category": "corrente",
@@ -442,7 +442,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-056",
-    "name": "Pulseira Cartie 3 Ã— 5 mm",
+    "name": "Pulseira Cartie 3 × 5 mm",
     "length": 0,
     "priceCents": 25490,
     "category": "pulseira",
@@ -450,7 +450,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-057",
-    "name": "Pulseira Cartie 2 Ã— 3 mm",
+    "name": "Pulseira Cartie 2 × 3 mm",
     "length": 0,
     "priceCents": 11990,
     "category": "pulseira",
@@ -458,7 +458,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-058",
-    "name": "Pulseira Veneziana 2 Ã— 7 mm",
+    "name": "Pulseira Veneziana 2 × 7 mm",
     "length": 0,
     "priceCents": 8990,
     "category": "pulseira",
@@ -490,7 +490,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-062",
-    "name": "Pulseira Masculina 3 Ã— 1 Chapa 7 mm",
+    "name": "Pulseira Masculina 3 × 1 Chapa 7 mm",
     "length": 0,
     "priceCents": 55490,
     "category": "pulseira",
@@ -506,7 +506,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-064",
-    "name": "Brinco ZircÃ´nia Redonda 2 mm",
+    "name": "Brinco Zircônia Redonda 2 mm",
     "length": 0,
     "category": "brinco",
     "originalPriceCents": 477,
@@ -515,7 +515,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-065",
-    "name": "Brinco ZircÃ´nia Redonda 3 mm",
+    "name": "Brinco Zircônia Redonda 3 mm",
     "length": 0,
     "category": "brinco",
     "originalPriceCents": 600,
@@ -524,7 +524,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-066",
-    "name": "Brinco ZircÃ´nia Redonda 4 mm",
+    "name": "Brinco Zircônia Redonda 4 mm",
     "length": 0,
     "category": "brinco",
     "originalPriceCents": 665,
@@ -533,7 +533,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-067",
-    "name": "Brinco ZircÃ´nia Redonda 5 mm",
+    "name": "Brinco Zircônia Redonda 5 mm",
     "length": 0,
     "category": "brinco",
     "originalPriceCents": 908,
@@ -542,7 +542,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-068",
-    "name": "Brinco ZircÃ´nia Redonda 6 mm",
+    "name": "Brinco Zircônia Redonda 6 mm",
     "length": 0,
     "category": "brinco",
     "originalPriceCents": 999,
@@ -551,7 +551,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-069",
-    "name": "Brinco ZircÃ´nia Redonda 7 mm",
+    "name": "Brinco Zircônia Redonda 7 mm",
     "length": 0,
     "category": "brinco",
     "originalPriceCents": 1330,
@@ -560,7 +560,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-070",
-    "name": "Brinco ZircÃ´nia Redonda 8 mm",
+    "name": "Brinco Zircônia Redonda 8 mm",
     "length": 0,
     "category": "brinco",
     "originalPriceCents": 1480,
@@ -569,7 +569,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-071",
-    "name": "Brinco ZircÃ´nia Redonda 9 mm",
+    "name": "Brinco Zircônia Redonda 9 mm",
     "length": 0,
     "category": "brinco",
     "originalPriceCents": 1978,
@@ -578,7 +578,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-072",
-    "name": "Brinco ZircÃ´nia Redonda 10 mm",
+    "name": "Brinco Zircônia Redonda 10 mm",
     "length": 0,
     "category": "brinco",
     "originalPriceCents": 2109,
@@ -587,7 +587,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-073",
-    "name": "Brinco ZircÃ´nia Redonda 12 mm",
+    "name": "Brinco Zircônia Redonda 12 mm",
     "length": 0,
     "category": "brinco",
     "originalPriceCents": 3952,
@@ -641,7 +641,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-079",
-    "name": "Pingente Medalha Oval SÃ£o Jorge 1,5 cm",
+    "name": "Pingente Medalha Oval São Jorge 1,5 cm",
     "length": 0,
     "category": "pingente",
     "originalPriceCents": 4573,
@@ -650,7 +650,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-080",
-    "name": "Pingente Medalha Oval SÃ£o Miguel Arcanjo 1,5 cm",
+    "name": "Pingente Medalha Oval São Miguel Arcanjo 1,5 cm",
     "length": 0,
     "category": "pingente",
     "originalPriceCents": 5111,
@@ -659,7 +659,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-081",
-    "name": "Pingente Medalha Redonda SÃ£o Bento Frente e Verso 2,5 cm",
+    "name": "Pingente Medalha Redonda São Bento Frente e Verso 2,5 cm",
     "length": 0,
     "category": "pingente",
     "originalPriceCents": 12374,
@@ -668,7 +668,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-082",
-    "name": "Pingente Medalha Redonda SÃ£o Bento Frente e Verso 2 cm",
+    "name": "Pingente Medalha Redonda São Bento Frente e Verso 2 cm",
     "length": 0,
     "category": "pingente",
     "originalPriceCents": 7532,
@@ -677,7 +677,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-083",
-    "name": "Pingente Medalha Redonda SÃ£o Bento Frente e Verso 1,5 cm",
+    "name": "Pingente Medalha Redonda São Bento Frente e Verso 1,5 cm",
     "length": 0,
     "category": "pingente",
     "originalPriceCents": 2690,
@@ -686,7 +686,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-084",
-    "name": "Pingente Medalha Redonda SÃ£o Bento Frente e Verso 1 cm",
+    "name": "Pingente Medalha Redonda São Bento Frente e Verso 1 cm",
     "length": 0,
     "category": "pingente",
     "originalPriceCents": 1614,
@@ -695,7 +695,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-085",
-    "name": "Pingente Placa Redonda SÃ£o Jorge Vazada 1,5 cm",
+    "name": "Pingente Placa Redonda São Jorge Vazada 1,5 cm",
     "length": 0,
     "category": "pingente",
     "originalPriceCents": 2152,
@@ -722,7 +722,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-088",
-    "name": "Pingente Cruz MÃ©dia Fios Meio #MC81",
+    "name": "Pingente Cruz Média Fios Meio #MC81",
     "length": 0,
     "category": "pingente",
     "originalPriceCents": 10850,
@@ -758,7 +758,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-092",
-    "name": "Pingente Cruz MÃ©dia Vazada #MC84",
+    "name": "Pingente Cruz Média Vazada #MC84",
     "length": 0,
     "category": "pingente",
     "originalPriceCents": 5425,
@@ -839,7 +839,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-101",
-    "name": "Pingente CifrÃ£o P #MC52",
+    "name": "Pingente Cifrão P #MC52",
     "length": 0,
     "category": "pingente",
     "originalPriceCents": 1925,
@@ -848,7 +848,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-102",
-    "name": "Pingente SÃ£o Jorge Aro Oval M #MC44",
+    "name": "Pingente São Jorge Aro Oval M #MC44",
     "length": 0,
     "category": "pingente",
     "originalPriceCents": 5425,
@@ -920,7 +920,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-110",
-    "name": "Pingente Medalha SÃ£o Jorge Oval M #MC43",
+    "name": "Pingente Medalha São Jorge Oval M #MC43",
     "length": 0,
     "category": "pingente",
     "originalPriceCents": 5425,
@@ -929,7 +929,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-111",
-    "name": "Pingente FÃ© G #MC45",
+    "name": "Pingente Fé G #MC45",
     "length": 0,
     "category": "pingente",
     "originalPriceCents": 4900,
@@ -938,7 +938,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-112",
-    "name": "Pingente SÃ£o Jorge Aro GG #MC48",
+    "name": "Pingente São Jorge Aro GG #MC48",
     "length": 0,
     "category": "pingente",
     "originalPriceCents": 19775,
@@ -983,7 +983,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-117",
-    "name": "Pingente SÃ£o Jorge Aro Trabalhado M #MC19",
+    "name": "Pingente São Jorge Aro Trabalhado M #MC19",
     "length": 0,
     "category": "pingente",
     "originalPriceCents": 6125,
@@ -1037,7 +1037,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-123",
-    "name": "Pingente CifrÃ£o M #MC03",
+    "name": "Pingente Cifrão M #MC03",
     "length": 0,
     "category": "pingente",
     "originalPriceCents": 3150,
@@ -1046,7 +1046,7 @@ const PRODUCTS = [
   },
   {
     "id": "NP-124",
-    "name": "Pingente SÃ£o Jorge Grande #MC18",
+    "name": "Pingente São Jorge Grande #MC18",
     "length": 0,
     "category": "pingente",
     "originalPriceCents": 10850,
@@ -1058,7 +1058,7 @@ const PRODUCTS = [
     "name": "Pingente Letra Cravejada B",
     "priceCents": 5290,
     "originalPriceCents": 2850,
-    "category": "feminino",
+    "category": "pingente",
     "image": "fotos/NP-125-preto.webp",
     "collection": "letras",
     "supplierPromoCents": 2130,
@@ -1070,7 +1070,7 @@ const PRODUCTS = [
     "name": "Pingente Letra Cravejada C",
     "priceCents": 5290,
     "originalPriceCents": 2850,
-    "category": "feminino",
+    "category": "pingente",
     "image": "fotos/NP-126-preto.webp",
     "collection": "letras",
     "supplierPromoCents": 2130,
@@ -1082,7 +1082,7 @@ const PRODUCTS = [
     "name": "Pingente Letra Cravejada D",
     "priceCents": 5290,
     "originalPriceCents": 2850,
-    "category": "feminino",
+    "category": "pingente",
     "image": "fotos/NP-127-preto.webp",
     "collection": "letras",
     "supplierPromoCents": 2130,
@@ -1090,11 +1090,23 @@ const PRODUCTS = [
     "originalImage": "fotos/NP-127-original.webp"
   },
   {
+    "id": "NP-130",
+    "name": "Pingente Letra Cravejada E",
+    "priceCents": 5290,
+    "originalPriceCents": 2850,
+    "category": "pingente",
+    "image": "fotos/NP-130-preto.webp",
+    "collection": "letras",
+    "supplierPromoCents": 2130,
+    "sourceUrl": "https://atacadoklaf.upcatalogo.com.br/produto/pingente-letra-cravejada-media",
+    "originalImage": "fotos/NP-130-original.webp"
+  },
+  {
     "id": "NP-128",
     "name": "Pingente Letra Cravejada F",
     "priceCents": 5290,
     "originalPriceCents": 2850,
-    "category": "feminino",
+    "category": "pingente",
     "image": "fotos/NP-128-preto.webp",
     "collection": "letras",
     "supplierPromoCents": 2130,
@@ -1106,7 +1118,7 @@ const PRODUCTS = [
     "name": "Pingente Letra Cravejada G",
     "priceCents": 5290,
     "originalPriceCents": 2850,
-    "category": "feminino",
+    "category": "pingente",
     "image": "fotos/NP-129-preto.webp",
     "collection": "letras",
     "supplierPromoCents": 2130,
@@ -1114,23 +1126,23 @@ const PRODUCTS = [
     "originalImage": "fotos/NP-129-original.webp"
   },
   {
-    "id": "NP-130",
-    "name": "Pingente Letra Cravejada E",
+    "id": "NP-135",
+    "name": "Pingente Letra Cravejada H",
     "priceCents": 5290,
     "originalPriceCents": 2850,
-    "category": "feminino",
-    "image": "fotos/NP-130-preto.webp",
+    "category": "pingente",
+    "image": "fotos/NP-135-preto.webp",
     "collection": "letras",
     "supplierPromoCents": 2130,
     "sourceUrl": "https://atacadoklaf.upcatalogo.com.br/produto/pingente-letra-cravejada-media",
-    "originalImage": "fotos/NP-130-original.webp"
+    "originalImage": "fotos/NP-135-original.webp"
   },
   {
     "id": "NP-131",
     "name": "Pingente Letra Cravejada I",
     "priceCents": 5290,
     "originalPriceCents": 2850,
-    "category": "feminino",
+    "category": "pingente",
     "image": "fotos/NP-131-preto.webp",
     "collection": "letras",
     "supplierPromoCents": 2130,
@@ -1142,7 +1154,7 @@ const PRODUCTS = [
     "name": "Pingente Letra Cravejada J",
     "priceCents": 5290,
     "originalPriceCents": 2850,
-    "category": "feminino",
+    "category": "pingente",
     "image": "fotos/NP-132-preto.webp",
     "collection": "letras",
     "supplierPromoCents": 2130,
@@ -1154,7 +1166,7 @@ const PRODUCTS = [
     "name": "Pingente Letra Cravejada K",
     "priceCents": 5290,
     "originalPriceCents": 2850,
-    "category": "feminino",
+    "category": "pingente",
     "image": "fotos/NP-133-preto.webp",
     "collection": "letras",
     "supplierPromoCents": 2130,
@@ -1166,7 +1178,7 @@ const PRODUCTS = [
     "name": "Pingente Letra Cravejada L",
     "priceCents": 5290,
     "originalPriceCents": 2850,
-    "category": "feminino",
+    "category": "pingente",
     "image": "fotos/NP-134-preto.webp",
     "collection": "letras",
     "supplierPromoCents": 2130,
@@ -1174,23 +1186,23 @@ const PRODUCTS = [
     "originalImage": "fotos/NP-134-original.webp"
   },
   {
-    "id": "NP-135",
-    "name": "Pingente Letra Cravejada H",
+    "id": "NP-139",
+    "name": "Pingente Letra Cravejada M",
     "priceCents": 5290,
     "originalPriceCents": 2850,
-    "category": "feminino",
-    "image": "fotos/NP-135-preto.webp",
+    "category": "pingente",
+    "image": "fotos/NP-139-preto.webp",
     "collection": "letras",
     "supplierPromoCents": 2130,
     "sourceUrl": "https://atacadoklaf.upcatalogo.com.br/produto/pingente-letra-cravejada-media",
-    "originalImage": "fotos/NP-135-original.webp"
+    "originalImage": "fotos/NP-139-original.webp"
   },
   {
     "id": "NP-136",
     "name": "Pingente Letra Cravejada N",
     "priceCents": 5290,
     "originalPriceCents": 2850,
-    "category": "feminino",
+    "category": "pingente",
     "image": "fotos/NP-136-preto.webp",
     "collection": "letras",
     "supplierPromoCents": 2130,
@@ -1202,7 +1214,7 @@ const PRODUCTS = [
     "name": "Pingente Letra Cravejada O",
     "priceCents": 5290,
     "originalPriceCents": 2850,
-    "category": "feminino",
+    "category": "pingente",
     "image": "fotos/NP-137-preto.webp",
     "collection": "letras",
     "supplierPromoCents": 2130,
@@ -1214,7 +1226,7 @@ const PRODUCTS = [
     "name": "Pingente Letra Cravejada P",
     "priceCents": 5290,
     "originalPriceCents": 2850,
-    "category": "feminino",
+    "category": "pingente",
     "image": "fotos/NP-138-preto.webp",
     "collection": "letras",
     "supplierPromoCents": 2130,
@@ -1222,23 +1234,23 @@ const PRODUCTS = [
     "originalImage": "fotos/NP-138-original.webp"
   },
   {
-    "id": "NP-139",
-    "name": "Pingente Letra Cravejada M",
+    "id": "NP-143",
+    "name": "Pingente Letra Cravejada Q",
     "priceCents": 5290,
     "originalPriceCents": 2850,
-    "category": "feminino",
-    "image": "fotos/NP-139-preto.webp",
+    "category": "pingente",
+    "image": "fotos/NP-143-preto.webp",
     "collection": "letras",
     "supplierPromoCents": 2130,
     "sourceUrl": "https://atacadoklaf.upcatalogo.com.br/produto/pingente-letra-cravejada-media",
-    "originalImage": "fotos/NP-139-original.webp"
+    "originalImage": "fotos/NP-143-original.webp"
   },
   {
     "id": "NP-140",
     "name": "Pingente Letra Cravejada R",
     "priceCents": 5290,
     "originalPriceCents": 2850,
-    "category": "feminino",
+    "category": "pingente",
     "image": "fotos/NP-140-preto.webp",
     "collection": "letras",
     "supplierPromoCents": 2130,
@@ -1250,7 +1262,7 @@ const PRODUCTS = [
     "name": "Pingente Letra Cravejada S",
     "priceCents": 5290,
     "originalPriceCents": 2850,
-    "category": "feminino",
+    "category": "pingente",
     "image": "fotos/NP-141-preto.webp",
     "collection": "letras",
     "supplierPromoCents": 2130,
@@ -1262,7 +1274,7 @@ const PRODUCTS = [
     "name": "Pingente Letra Cravejada T",
     "priceCents": 5290,
     "originalPriceCents": 2850,
-    "category": "feminino",
+    "category": "pingente",
     "image": "fotos/NP-142-preto.webp",
     "collection": "letras",
     "supplierPromoCents": 2130,
@@ -1270,40 +1282,28 @@ const PRODUCTS = [
     "originalImage": "fotos/NP-142-original.webp"
   },
   {
-    "id": "NP-143",
-    "name": "Pingente Letra Cravejada Q",
+    "id": "NP-145",
+    "name": "Pingente Letra Cravejada U",
     "priceCents": 5290,
     "originalPriceCents": 2850,
-    "category": "feminino",
-    "image": "fotos/NP-143-preto.webp",
+    "category": "pingente",
+    "image": "fotos/NP-145-preto.webp",
     "collection": "letras",
     "supplierPromoCents": 2130,
     "sourceUrl": "https://atacadoklaf.upcatalogo.com.br/produto/pingente-letra-cravejada-media",
-    "originalImage": "fotos/NP-143-original.webp"
+    "originalImage": "fotos/NP-145-original.webp"
   },
   {
     "id": "NP-144",
     "name": "Pingente Letra Cravejada V",
     "priceCents": 5290,
     "originalPriceCents": 2850,
-    "category": "feminino",
+    "category": "pingente",
     "image": "fotos/NP-144-preto.webp",
     "collection": "letras",
     "supplierPromoCents": 2130,
     "sourceUrl": "https://atacadoklaf.upcatalogo.com.br/produto/pingente-letra-cravejada-media",
     "originalImage": "fotos/NP-144-original.webp"
-  },
-  {
-    "id": "NP-145",
-    "name": "Pingente Letra Cravejada U",
-    "priceCents": 5290,
-    "originalPriceCents": 2850,
-    "category": "feminino",
-    "image": "fotos/NP-145-preto.webp",
-    "collection": "letras",
-    "supplierPromoCents": 2130,
-    "sourceUrl": "https://atacadoklaf.upcatalogo.com.br/produto/pingente-letra-cravejada-media",
-    "originalImage": "fotos/NP-145-original.webp"
   },
   {
     "name": "Pulseira Trevo Vermelho Liso Meio",
