@@ -319,63 +319,71 @@ PRODUCTS.push(...[
     "name": "Gargantilha Riviera 1,8 mm",
     "length": 40,
     "priceCents": 18990,
-    "category": "riviera",
+    "category": "corrente",
     "image": "NP-N36.webp",
-    "priceFrom": false
+    "priceFrom": false,
+    "collection": "riviera"
   },
   {
     "id": "NP-N37",
     "name": "Conjunto Riviera 2 mm",
     "length": null,
     "priceCents": 37290,
-    "category": "riviera",
+    "category": "corrente",
     "image": "NP-N37.webp",
-    "priceFrom": false
+    "priceFrom": false,
+    "collection": "riviera",
+    "additionalCategory": "pulseira"
   },
   {
     "id": "NP-N38",
     "name": "Pulseira Riviera 2 mm",
     "length": null,
     "priceCents": 11590,
-    "category": "riviera",
+    "category": "pulseira",
     "image": "NP-N38.webp",
-    "priceFrom": false
+    "priceFrom": false,
+    "collection": "riviera"
   },
   {
     "id": "NP-N39",
     "name": "Gargantilha Riviera 2 mm",
     "length": 40,
     "priceCents": 25690,
-    "category": "riviera",
+    "category": "corrente",
     "image": "NP-N39.webp",
-    "priceFrom": false
+    "priceFrom": false,
+    "collection": "riviera"
   },
   {
     "id": "NP-N40",
     "name": "Conjunto Riviera 4 mm",
     "length": null,
     "priceCents": 94790,
-    "category": "riviera",
+    "category": "corrente",
     "image": "NP-N40.webp",
-    "priceFrom": false
+    "priceFrom": false,
+    "collection": "riviera",
+    "additionalCategory": "pulseira"
   },
   {
     "id": "NP-N41",
     "name": "Pulseira Riviera 4 mm",
     "length": null,
     "priceCents": 27990,
-    "category": "riviera",
+    "category": "pulseira",
     "image": "NP-N41.webp",
-    "priceFrom": false
+    "priceFrom": false,
+    "collection": "riviera"
   },
   {
     "id": "NP-N42",
     "name": "Gargantilha Riviera 4 mm",
     "length": 40,
     "priceCents": 66790,
-    "category": "riviera",
+    "category": "corrente",
     "image": "NP-N42.webp",
-    "priceFrom": false
+    "priceFrom": false,
+    "collection": "riviera"
   }
 ]);
-
