@@ -1,0 +1,26 @@
+/* Fotos novas no mesmo quadro quadrado usado pelo catálogo Neves. */
+.photo:has(img.neves-colecao-foto) {
+  background: #08090a;
+  aspect-ratio: 1;
+}
+
+.photo img.neves-colecao-foto {
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  padding: 8%;
+  object-fit: contain;
+  object-position: center;
+}
+
+.detail-photo img.neves-colecao-foto {
+  box-sizing: border-box;
+  background: #08090a;
+  padding: 8%;
+  object-fit: contain;
+}
+/* As fotos do estojo já têm enquadramento quadrado e fundo tratado. */
+.photo img.neves-colecao-foto[src$="-refinado.webp"],
+.detail-photo img.neves-colecao-foto[src$="-refinado.webp"] {
+  padding: 0;
+}
