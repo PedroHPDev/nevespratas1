@@ -3,7 +3,7 @@ document.documentElement.classList.add('js');
 (() => {
  const $=s=>document.querySelector(s), money=n=>new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).format(n/100);
  const labels={todos:'Todas as peças',corrente:'Correntes',pulseira:'Pulseiras',brinco:'Brincos',pingente:'Pingentes',feminino:'Feminino',semaninha:'Semaninha'};
- const subfilters={corrente:[['todos','Todas'],['riviera','Riviera']],pulseira:[['todos','Todas'],['riviera','Riviera']],feminino:[['todos','Todas'],['trevos','Linha Trevos'],['gargantilhas','Gargantilhas'],['zirconias','Pedras & Zircônias'],['perolas','Resina & Pérolas']],pingente:[['todos','Todos'],['letras','Letras Cravejadas']]};
+ const subfilters={feminino:[['todos','Todas'],['trevos','Linha Trevos'],['gargantilhas','Gargantilhas'],['zirconias','Pedras & Zircônias'],['perolas','Resina & Pérolas']],pingente:[['todos','Todos'],['letras','Letras Cravejadas']]};
  const key='neves-pedido-v1', byId=new Map(PRODUCTS.map(p=>[p.id,p]));
  let cart={},category='todos',collection='todos',visibleLimit=24,detailProduct=null,trigger=null,timer;
  try{const saved=JSON.parse(localStorage.getItem(key)||'{}');for(const [id,q] of Object.entries(saved||{}))if(byId.has(id)&&Number.isInteger(q)&&q>0)cart[id]=Math.min(q,99);}catch{}
@@ -61,5 +61,6 @@ function setPhoto(img,p){let attempted=false;img.classList.toggle('neves-colecao
  for(const id of ['#open-cart','#review-cart'])$(id).addEventListener('click',event=>open($('#cart'),event.currentTarget));
  document.querySelectorAll('[data-contact]').forEach(a=>{a.href=wa('Olá, Neves Pratas! Gostaria de saber mais sobre as peças do catálogo.');a.target='_blank';a.rel='noopener';});render();updateCart();
 })();
+
 
 
