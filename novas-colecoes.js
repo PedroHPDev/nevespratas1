@@ -5,7 +5,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 5490,
     "category": "alianca",
-    "image": "NP-N01.webp",
+    "image": "NP-N01-preto.webp",
     "priceFrom": true
   },
   {
@@ -14,7 +14,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 7290,
     "category": "alianca",
-    "image": "NP-N02.webp",
+    "image": "NP-N02-preto.webp",
     "priceFrom": true
   },
   {
@@ -23,7 +23,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 6390,
     "category": "alianca",
-    "image": "NP-N03.webp",
+    "image": "NP-N03-preto.webp",
     "priceFrom": true
   },
   {
@@ -32,7 +32,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 10690,
     "category": "alianca",
-    "image": "NP-N04.webp",
+    "image": "NP-N04-preto.webp",
     "priceFrom": true
   },
   {
@@ -41,7 +41,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 11890,
     "category": "alianca",
-    "image": "NP-N05.jpg",
+    "image": "NP-N05-preto.webp",
     "priceFrom": true
   },
   {
@@ -50,7 +50,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 9790,
     "category": "alianca",
-    "image": "NP-N06.jpg",
+    "image": "NP-N06-preto.webp",
     "priceFrom": true
   },
   {
@@ -59,7 +59,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 6990,
     "category": "alianca",
-    "image": "NP-N07.jpg",
+    "image": "NP-N07-preto.webp",
     "priceFrom": true
   },
   {
@@ -68,7 +68,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 9390,
     "category": "alianca",
-    "image": "NP-N08.jpg",
+    "image": "NP-N08-preto.webp",
     "priceFrom": true
   },
   {
@@ -77,7 +77,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 6190,
     "category": "alianca",
-    "image": "NP-N09.jpg",
+    "image": "NP-N09-preto.webp",
     "priceFrom": true
   },
   {
@@ -86,7 +86,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 7790,
     "category": "alianca",
-    "image": "NP-N10.jpg",
+    "image": "NP-N10-preto.webp",
     "priceFrom": true
   },
   {
@@ -95,7 +95,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 5390,
     "category": "alianca",
-    "image": "NP-N11.jpg",
+    "image": "NP-N11-preto.webp",
     "priceFrom": true
   },
   {
@@ -104,7 +104,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 10390,
     "category": "alianca",
-    "image": "NP-N12.jpg",
+    "image": "NP-N12-preto.webp",
     "priceFrom": true
   },
   {
@@ -113,7 +113,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 10390,
     "category": "alianca",
-    "image": "NP-N13.jpg",
+    "image": "NP-N13-preto.webp",
     "priceFrom": true
   },
   {
