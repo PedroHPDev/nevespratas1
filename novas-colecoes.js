@@ -386,6 +386,4 @@ PRODUCTS.push(...[
     "priceFrom": false,
     "collection": "riviera"
   }
-]);
-
-
+].filter(product => product.category !== 'alianca'));

@@ -2,7 +2,7 @@
 document.documentElement.classList.add('js');
 (() => {
  const $=s=>document.querySelector(s), money=n=>new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).format(n/100);
- const labels={todos:'Todas as peças',corrente:'Correntes',pulseira:'Pulseiras',brinco:'Brincos',pingente:'Pingentes',feminino:'Feminino',alianca:'Alianças',semaninha:'Semaninha'};
+ const labels={todos:'Todas as peças',corrente:'Correntes',pulseira:'Pulseiras',brinco:'Brincos',pingente:'Pingentes',feminino:'Feminino',semaninha:'Semaninha'};
  const subfilters={corrente:[['todos','Todas'],['riviera','Riviera']],pulseira:[['todos','Todas'],['riviera','Riviera']],feminino:[['todos','Todas'],['trevos','Linha Trevos'],['gargantilhas','Gargantilhas'],['zirconias','Pedras & Zircônias'],['perolas','Resina & Pérolas']],pingente:[['todos','Todos'],['letras','Letras Cravejadas']]};
  const key='neves-pedido-v1', byId=new Map(PRODUCTS.map(p=>[p.id,p]));
  let cart={},category='todos',collection='todos',visibleLimit=24,detailProduct=null,trigger=null,timer;
@@ -50,7 +50,7 @@ function setPhoto(img,p){let attempted=false;img.classList.toggle('neves-colecao
  if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-visible');io.unobserve(e.target);}}),{rootMargin:'0px 0px -8% 0px'});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));}else document.querySelectorAll('.reveal').forEach(el=>el.classList.add('is-visible'));
  document.querySelectorAll('[data-filter]').forEach(a=>a.addEventListener('click',()=>select(a.dataset.filter)));
 
- const picks={corrente:'NP-019',pulseira:'NP-055',brinco:'NP-067',pingente:'NP-074',feminino:'NP-162',alianca:'NP-N01',semaninha:'NP-N14'};
+ const picks={corrente:'NP-019',pulseira:'NP-055',brinco:'NP-067',pingente:'NP-074',feminino:'NP-162',semaninha:'NP-N14'};
  const pickImages={corrente:'destaque-corrente.png',pulseira:'destaque-pulseira.png',brinco:'destaque-brincos.png',pingente:'destaque-pingente.png'};
  for(const [cat,id] of Object.entries(picks)){const b=node('button','category');b.setAttribute('aria-label','Explorar '+labels[cat]);const selectedImage=pickImages[cat]||byId.get(id).image;b.append(photo({...byId.get(id),image:selectedImage}));const title=node('span','',labels[cat]);title.append(node('span','','↗'));b.append(title);b.addEventListener('click',()=>{select(cat);$('#catalogo').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});});$('#categories').append(b);}
  $('#hero-photo').src='destaque-pulseira.png';
@@ -61,4 +61,5 @@ function setPhoto(img,p){let attempted=false;img.classList.toggle('neves-colecao
  for(const id of ['#open-cart','#review-cart'])$(id).addEventListener('click',event=>open($('#cart'),event.currentTarget));
  document.querySelectorAll('[data-contact]').forEach(a=>{a.href=wa('Olá, Neves Pratas! Gostaria de saber mais sobre as peças do catálogo.');a.target='_blank';a.rel='noopener';});render();updateCart();
 })();
+
 
