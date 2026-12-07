@@ -122,7 +122,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 3690,
     "category": "semaninha",
-    "image": "NP-N14.webp",
+    "image": "NP-N14-preto.webp",
     "priceFrom": false
   },
   {
@@ -131,7 +131,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 3690,
     "category": "semaninha",
-    "image": "NP-N15.webp",
+    "image": "NP-N15-preto.webp",
     "priceFrom": false
   },
   {
@@ -140,7 +140,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 3690,
     "category": "semaninha",
-    "image": "NP-N16.webp",
+    "image": "NP-N16-preto.webp",
     "priceFrom": false
   },
   {
@@ -149,7 +149,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 3690,
     "category": "semaninha",
-    "image": "NP-N17.webp",
+    "image": "NP-N17-preto.webp",
     "priceFrom": false
   },
   {
@@ -158,7 +158,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 3690,
     "category": "semaninha",
-    "image": "NP-N18.jpg",
+    "image": "NP-N18-preto.webp",
     "priceFrom": false
   },
   {
@@ -167,7 +167,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 3690,
     "category": "semaninha",
-    "image": "NP-N19.jpg",
+    "image": "NP-N19-preto.webp",
     "priceFrom": false
   },
   {
@@ -176,7 +176,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 3690,
     "category": "semaninha",
-    "image": "NP-N20.jpg",
+    "image": "NP-N20-preto.webp",
     "priceFrom": false
   },
   {
@@ -185,7 +185,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 3690,
     "category": "semaninha",
-    "image": "NP-N21.jpg",
+    "image": "NP-N21-preto.webp",
     "priceFrom": false
   },
   {
@@ -194,7 +194,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 3690,
     "category": "semaninha",
-    "image": "NP-N22.jpg",
+    "image": "NP-N22-preto.webp",
     "priceFrom": false
   },
   {
@@ -203,7 +203,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 3690,
     "category": "semaninha",
-    "image": "NP-N23.jpg",
+    "image": "NP-N23-preto.webp",
     "priceFrom": false
   },
   {
@@ -212,7 +212,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 3690,
     "category": "semaninha",
-    "image": "NP-N24.jpg",
+    "image": "NP-N24-preto.webp",
     "priceFrom": false
   },
   {
@@ -221,7 +221,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 3290,
     "category": "semaninha",
-    "image": "NP-N25.jpg",
+    "image": "NP-N25-preto.webp",
     "priceFrom": false
   },
   {
@@ -230,7 +230,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 3290,
     "category": "semaninha",
-    "image": "NP-N26.jpg",
+    "image": "NP-N26-preto.webp",
     "priceFrom": false
   },
   {
@@ -239,7 +239,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 3290,
     "category": "semaninha",
-    "image": "NP-N27.jpg",
+    "image": "NP-N27-preto.webp",
     "priceFrom": false
   },
   {
@@ -248,7 +248,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 3290,
     "category": "semaninha",
-    "image": "NP-N28.jpg",
+    "image": "NP-N28-preto.webp",
     "priceFrom": false
   },
   {
@@ -257,7 +257,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 3290,
     "category": "semaninha",
-    "image": "NP-N29.jpg",
+    "image": "NP-N29-preto.webp",
     "priceFrom": false
   },
   {
@@ -266,7 +266,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 3290,
     "category": "semaninha",
-    "image": "NP-N30.jpg",
+    "image": "NP-N30-preto.webp",
     "priceFrom": false
   },
   {
@@ -275,7 +275,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 3290,
     "category": "semaninha",
-    "image": "https://cdn.upcatalogo.com.br/img/sites/3947/2024/10/IMG_20241021_153641-scaled.jpg",
+    "image": "NP-N31-preto.webp",
     "priceFrom": false
   },
   {
@@ -284,7 +284,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 3290,
     "category": "semaninha",
-    "image": "https://cdn.upcatalogo.com.br/img/sites/3947/2024/10/IMG_20241021_153615-scaled.jpg",
+    "image": "NP-N32-preto.webp",
     "priceFrom": false
   },
   {
@@ -293,7 +293,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 3290,
     "category": "semaninha",
-    "image": "https://cdn.upcatalogo.com.br/img/sites/3947/2024/10/IMG_20241021_153352-scaled.jpg",
+    "image": "NP-N33-preto.webp",
     "priceFrom": false
   },
   {
@@ -302,7 +302,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 3290,
     "category": "semaninha",
-    "image": "https://cdn.upcatalogo.com.br/img/sites/3947/2024/10/IMG_20241021_150519-scaled.jpg",
+    "image": "NP-N34-preto.webp",
     "priceFrom": false
   },
   {
@@ -311,7 +311,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 3290,
     "category": "semaninha",
-    "image": "https://cdn.upcatalogo.com.br/img/sites/3947/2024/08/IMG_20240813_181137-scaled.jpg",
+    "image": "NP-N35-preto.webp",
     "priceFrom": false
   },
   {
