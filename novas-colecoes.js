@@ -5,7 +5,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 5490,
     "category": "alianca",
-    "image": "NP-N01-estojo-preto.webp",
+    "image": "NP-N01-refinado.webp",
     "priceFrom": true
   },
   {
@@ -14,7 +14,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 7290,
     "category": "alianca",
-    "image": "NP-N02-estojo-preto.webp",
+    "image": "NP-N02-refinado.webp",
     "priceFrom": true
   },
   {
@@ -23,7 +23,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 6390,
     "category": "alianca",
-    "image": "NP-N03-estojo-preto.webp",
+    "image": "NP-N03-refinado.webp",
     "priceFrom": true
   },
   {
@@ -32,7 +32,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 10690,
     "category": "alianca",
-    "image": "NP-N04-estojo-preto.webp",
+    "image": "NP-N04-refinado.webp",
     "priceFrom": true
   },
   {
@@ -41,7 +41,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 11890,
     "category": "alianca",
-    "image": "NP-N05-estojo-preto.webp",
+    "image": "NP-N05-refinado.webp",
     "priceFrom": true
   },
   {
@@ -50,7 +50,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 9790,
     "category": "alianca",
-    "image": "NP-N06-estojo-preto.webp",
+    "image": "NP-N06-refinado.webp",
     "priceFrom": true
   },
   {
@@ -59,7 +59,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 6990,
     "category": "alianca",
-    "image": "NP-N07-estojo-preto.webp",
+    "image": "NP-N07-refinado.webp",
     "priceFrom": true
   },
   {
@@ -68,7 +68,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 9390,
     "category": "alianca",
-    "image": "NP-N08-estojo-preto.webp",
+    "image": "NP-N08-refinado.webp",
     "priceFrom": true
   },
   {
@@ -77,7 +77,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 6190,
     "category": "alianca",
-    "image": "NP-N09-estojo-preto.webp",
+    "image": "NP-N09-refinado.webp",
     "priceFrom": true
   },
   {
@@ -86,7 +86,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 7790,
     "category": "alianca",
-    "image": "NP-N10-estojo-preto.webp",
+    "image": "NP-N10-refinado.webp",
     "priceFrom": true
   },
   {
@@ -95,7 +95,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 5390,
     "category": "alianca",
-    "image": "NP-N11-estojo-preto.webp",
+    "image": "NP-N11-refinado.webp",
     "priceFrom": true
   },
   {
@@ -104,7 +104,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 10390,
     "category": "alianca",
-    "image": "NP-N12-estojo-preto.webp",
+    "image": "NP-N12-refinado.webp",
     "priceFrom": true
   },
   {
@@ -113,7 +113,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 10390,
     "category": "alianca",
-    "image": "NP-N13-estojo-preto.webp",
+    "image": "NP-N13-refinado.webp",
     "priceFrom": true
   },
   {
@@ -387,4 +387,5 @@ PRODUCTS.push(...[
     "collection": "riviera"
   }
 ]);
+
 

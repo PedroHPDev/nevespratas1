@@ -19,3 +19,8 @@
   padding: 8%;
   object-fit: contain;
 }
+/* As fotos do estojo já têm enquadramento quadrado e fundo tratado. */
+.photo img.neves-colecao-foto[src$="-refinado.webp"],
+.detail-photo img.neves-colecao-foto[src$="-refinado.webp"] {
+  padding: 0;
+}
