@@ -320,7 +320,7 @@ PRODUCTS.push(...[
     "length": 40,
     "priceCents": 18990,
     "category": "corrente",
-    "image": "NP-N36-grafite.webp",
+    "image": "NP-N36-grafite-hq.webp",
     "priceFrom": false,
     "collection": "riviera"
   },
@@ -330,7 +330,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 37290,
     "category": "corrente",
-    "image": "NP-N37-grafite.webp",
+    "image": "NP-N37-grafite-hq.webp",
     "priceFrom": false,
     "collection": "riviera",
     "additionalCategory": "pulseira"
@@ -341,7 +341,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 11590,
     "category": "pulseira",
-    "image": "NP-N38-grafite.webp",
+    "image": "NP-N38-grafite-hq.webp",
     "priceFrom": false,
     "collection": "riviera"
   },
@@ -351,7 +351,7 @@ PRODUCTS.push(...[
     "length": 40,
     "priceCents": 25690,
     "category": "corrente",
-    "image": "NP-N39-grafite.webp",
+    "image": "NP-N39-grafite-hq.webp",
     "priceFrom": false,
     "collection": "riviera"
   },
@@ -361,7 +361,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 94790,
     "category": "corrente",
-    "image": "NP-N40-grafite.webp",
+    "image": "NP-N40-grafite-hq.webp",
     "priceFrom": false,
     "collection": "riviera",
     "additionalCategory": "pulseira"
@@ -372,7 +372,7 @@ PRODUCTS.push(...[
     "length": null,
     "priceCents": 27990,
     "category": "pulseira",
-    "image": "NP-N41-grafite.webp",
+    "image": "NP-N41-grafite-hq.webp",
     "priceFrom": false,
     "collection": "riviera"
   },
@@ -382,9 +382,10 @@ PRODUCTS.push(...[
     "length": 40,
     "priceCents": 66790,
     "category": "corrente",
-    "image": "NP-N42-grafite.webp",
+    "image": "NP-N42-grafite-hq.webp",
     "priceFrom": false,
     "collection": "riviera"
   }
 ].filter(product => product.category !== 'alianca'));
+
 
